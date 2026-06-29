@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-http-server",
+  "version": "1.0.0",
+  "description": "Basic HTTP Server using Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "author": "Rai Tahid",
+  "license": "ISC"
+}
